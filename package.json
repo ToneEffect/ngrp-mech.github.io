@@ -1,0 +1,19 @@
+{
+  "name": "ngmech-website",
+  "version": "1.0.0",
+  "description": "NGMECH Roleplay Mechanic Website with Firebase",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "build": "echo 'No build step required'"
+  },
+  "dependencies": {
+    "firebase": "^12.11.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "keywords": ["firebase", "roleplay", "mechanic", "ngmech"],
+  "author": "NGMECH",
+  "license": "MIT"
+}
